@@ -1,0 +1,12 @@
+[
+{"id":"nlc","name":"国家图书馆","url":"https://meta.nlc.cn/v2/index.html","mode":"人工核验 / 授权导出","purpose":"ISBN、责任者、版本、出版社；不将版本出版年当成作品首发年。"},
+{"id":"douban","name":"豆瓣读书","url":"https://book.douban.com/","mode":"人工核验","purpose":"中文译名、版本、作者书目；不批量抓取评分、评论或简介。"},
+{"id":"modern","name":"中国现代文学馆","url":"https://www.wxg.org.cn/gctd/index.jhtml","mode":"人工核验 / 授权导出","purpose":"作家文献、作品目录及现代文学史覆盖。"},
+{"id":"plph","name":"人民文学出版社","url":"https://www.plph-hp.com/","catalog":"https://read.douban.com/provider/63687721/","mode":"公开目录 / 人工整理","purpose":"古今中外文学经典、作家文集、版本。"},
+{"id":"stph","name":"上海译文出版社","url":"https://www.yiwen.com.cn/book_series","mode":"公开书系下载 / 人工映射","purpose":"外国文学中文译本、书系及译者。"},
+{"id":"yilin","name":"译林出版社","url":"https://read.douban.com/provider/63687099/","mode":"出版社公开提供方目录 / 人工整理","purpose":"世界文学与翻译文学；区分电子书与原作。"},
+{"id":"imaginist","name":"理想国","url":"https://www.ilixiangguo.com/book/book/index","mode":"公开目录 / 人工整理","purpose":"当代文学、散文、文学评论、译本。"},
+{"id":"nmtl","name":"台湾文学馆","url":"https://data.gov.tw/en/datasets/40152","mode":"开放 JSON/XML / 人工映射","purpose":"馆藏版本信息；馆藏不代表作者的文学地域，需单独核验。","license":"Open Government Data License 1.0"},
+{"id":"aozora","name":"青空文库","url":"https://www.aozora.gr.jp/index_pages/person_all.html","download":"https://www.aozora.gr.jp/index_pages/list_person_all_extended_utf8.zip","terms":"https://www.aozora.gr.jp/guide/kijyunn.html","mode":"公开 CSV / ZIP","purpose":"作品、人物 ID、原文名、初出及图书卡；只导入著者，不将译者当作作者。"},
+{"id":"chinawriter","name":"中国作家网","url":"https://www.chinawriter.com.cn/","mode":"公开书汇 / 人工整理","purpose":"当代作家、作品与出版信息。"}
+]

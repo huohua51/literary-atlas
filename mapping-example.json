@@ -1,0 +1,6 @@
+{
+  "source_id": "nmtl",
+  "record_path": [],
+  "fields": {"title": "書名", "author": "作者", "publisher": "出版者", "edition_date": "出版日期", "isbn": "國際標準書號"},
+  "defaults": {"url": "https://data.gov.tw/en/datasets/40152"}
+}
